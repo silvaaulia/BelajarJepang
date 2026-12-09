@@ -8,22 +8,22 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Noto+Sans+JP:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="css/styles.css">
 </head>
 <body>
   <aside class="sidebar" id="sidebar">
     <div class="brand">
-      <div class="brand-mark">日</div>
-      <div><strong>Minna Nihongo</strong><span>Jepang dari dasar</span></div>
+      <div class="brand-mark" aria-label="Logo Minna no Nihongo">
+        <svg viewBox="0 0 48 48" aria-hidden="true" focusable="false">
+          <circle class="brand-sun" cx="24" cy="16" r="6"></circle>
+          <path class="brand-rays" d="M24 5v3M12 11l3 2M36 11l-3 2"></path>
+          <path class="brand-book" d="M7.5 24.5c5.8-2.2 11.3-1.5 16.5 2.2v13c-5.2-3.7-10.7-4.4-16.5-2.2zM40.5 24.5c-5.8-2.2-11.3-1.5-16.5 2.2v13c5.2-3.7 10.7-4.4 16.5-2.2z"></path>
+        </svg>
+      </div>
+      <div class="brand-copy"><strong>Minna no Nihongo</strong><span>Belajar bahasa Jepang</span></div>
       <button class="icon-btn sidebar-close" id="sidebarClose" aria-label="Tutup menu">×</button>
     </div>
     <nav class="main-nav" id="mainNav"></nav>
-    <div class="sidebar-footer">
-      <div class="daily-target">
-        <span>Target hari ini</span><strong id="sidebarTarget">2 / 2 materi</strong>
-        <div class="progress-track"><div id="sidebarTargetBar"></div></div>
-      </div>
-    </div>
   </aside>
 
   <main class="app-shell">
@@ -43,11 +43,11 @@
 
   <div class="toast" id="toast" role="status"></div>
   <div class="overlay" id="overlay"></div>
-  <script src="kotoba-pendamping.js"></script>
-  <script src="kotoba-tambahan.js"></script>
-  <script src="kotoba-pengayaan.js"></script>
-  <script src="kamus-dasar.js"></script>
-  <script src="kamus-katakana.js"></script>
-  <script src="app.js"></script>
+  <script src="js/data/kotoba-pendamping.js"></script>
+  <script src="js/data/kotoba-tambahan.js"></script>
+  <script src="js/data/kotoba-pengayaan.js"></script>
+  <script src="js/data/kamus-dasar.js"></script>
+  <script src="js/data/kamus-katakana.js"></script>
+  <script src="js/app.js"></script>
 </body>
 </html>
