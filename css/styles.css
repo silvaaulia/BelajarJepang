@@ -32,6 +32,7 @@ button { cursor:pointer; }
 .page-heading h1 { margin:0 0 5px; font-size:28px; letter-spacing:-.7px; } .page-heading p { margin:0; color:var(--muted); }
 .primary-btn,.secondary-btn { border:0; border-radius:9px; height:40px; padding:0 15px; font-weight:700; }
 .primary-btn { background:var(--red); color:#fff; } .secondary-btn { background:#fff; color:var(--text); border:1px solid var(--line); }
+.kanji-level.active { background:var(--red); border-color:var(--red); color:#fff; }
 .stats-grid { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-bottom:18px; }
 .stat-card,.panel { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); }
 .stat-card { padding:18px; } .stat-card-top { display:flex; justify-content:space-between; align-items:center; color:var(--muted); font-size:13px; }
@@ -332,3 +333,5 @@ button,input,select,textarea { max-width:100%; }
 .nav-group-icon { min-width:17px;text-align:center;font-size:14px;color:#c3cede; }
 .nav-group-items { padding-top:2px; }
 .nav-item { flex:0 0 45px;height:45px;margin:3px 0; }
+.pattern-meta ul { margin:7px 0 0;padding-left:19px; }
+.pattern-meta li+li { margin-top:5px; }
